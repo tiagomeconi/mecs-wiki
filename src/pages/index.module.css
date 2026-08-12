@@ -1,23 +1,275 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
 .heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+  padding: 4.25rem 1rem 2.5rem;
   position: relative;
   overflow: hidden;
+  background:
+    linear-gradient(90deg, var(--mecs-hero-start), var(--mecs-hero-end)),
+    radial-gradient(circle at top right, var(--mecs-hero-glow), transparent 34%),
+    var(--mecs-page-bg);
+  transition: padding 180ms ease;
+}
+
+.heroBannerSearching {
+  padding-top: 3rem;
+}
+
+.heroShell {
+  width: min(980px, 100%);
+  margin: 0 auto;
+}
+
+.heroContent {
+  width: min(850px, 100%);
+}
+
+.eyebrow,
+.searchLabel,
+.panelHeader span {
+  color: var(--mecs-accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.32rem 0.75rem;
+  border: 1px solid rgb(167 139 250 / 34%);
+  border-radius: 999px;
+  color: var(--mecs-accent);
+  background: var(--mecs-accent-soft);
+}
+
+.searchLabel,
+.panelHeader span,
+.resultItem span {
+  color: var(--mecs-accent);
+}
+
+.heroTitle {
+  max-width: 780px;
+  margin: 1rem 0 1rem;
+  color: var(--mecs-heading);
+  font-size: 3.95rem;
+  line-height: 1.02;
+  transition: font-size 180ms ease;
+}
+
+.heroBannerSearching .heroTitle {
+  font-size: 3.15rem;
+}
+
+.heroSubtitle {
+  max-width: 720px;
+  margin: 0 0 1.65rem;
+  color: var(--mecs-muted);
+  font-size: 1.05rem;
+}
+
+.searchLabel {
+  display: block;
+  margin-bottom: 0.55rem;
+}
+
+.searchInput {
+  width: min(850px, 100%);
+  min-height: 58px;
+  padding: 0 1.25rem;
+  border: 1px solid rgb(167 139 250 / 24%);
+  border-radius: 8px;
+  outline: 2px solid transparent;
+  color: var(--mecs-text);
+  background: var(--mecs-card-bg);
+  box-shadow: 0 10px 34px rgb(25 16 45 / 10%);
+  font-size: 1rem;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.searchInput:focus {
+  border-color: var(--mecs-accent-strong);
+  outline-color: var(--mecs-accent-soft);
+  box-shadow: 0 0 0 3px var(--mecs-accent-soft);
+}
+
+.resultsPanel {
+  width: min(850px, 100%);
+  margin-top: 1.85rem;
+  padding: 1.25rem;
+  border: 1px solid rgb(167 139 250 / 16%);
+  border-radius: 8px;
+  background: var(--mecs-panel-bg);
+  backdrop-filter: blur(14px);
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  color: var(--mecs-muted);
+}
+
+.panelHeader small {
+  color: var(--mecs-soft);
+}
+
+.resultList {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.resultItem {
+  position: relative;
+  display: block;
+  padding: 1.05rem 1.15rem;
+  border: 1px solid rgb(167 139 250 / 14%);
+  border-radius: 8px;
+  color: var(--mecs-text);
+  background: var(--mecs-card-bg);
+  animation: resultFadeIn 180ms ease both;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.resultItem:hover {
+  color: var(--mecs-heading);
+  text-decoration: none;
+  border-color: rgb(167 139 250 / 36%);
+  box-shadow: 0 12px 36px rgb(25 16 45 / 13%);
+  transform: translateY(-1px);
+}
+
+.resultItem span {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.resultItem strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.resultItem p {
+  max-width: 650px;
+  margin: 0.45rem 0 0;
+  color: var(--mecs-muted);
+}
+
+.resultItem em {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  color: var(--mecs-muted);
+  background: var(--mecs-chip-bg);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.emptyState {
+  padding: 1rem;
+  color: var(--mecs-muted);
+}
+
+.highlight {
+  padding: 0.02rem 0.1rem;
+  border-radius: 3px;
+  color: var(--mecs-heading);
+  background:
+    linear-gradient(
+      180deg,
+      transparent 8%,
+      rgb(196 181 253 / 12%) 8%,
+      rgb(167 139 250 / 22%) 88%,
+      transparent 88%
+    );
+  box-decoration-break: clone;
+  box-shadow: inset 0 -0.34em 0 rgb(167 139 250 / 20%);
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease;
+  -webkit-box-decoration-break: clone;
+}
+
+.heroStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  width: min(850px, 100%);
+  margin-top: 1.25rem;
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.heroBannerSearching .heroStats {
+  opacity: 0.72;
+  transform: translateY(-0.15rem);
+}
+
+.heroStats div {
+  padding: 1rem;
+  border: 1px solid rgb(167 139 250 / 14%);
+  border-radius: 8px;
+  background: var(--mecs-panel-bg);
+}
+
+.heroStats strong,
+.heroStats span {
+  display: block;
+}
+
+.heroStats strong {
+  color: var(--mecs-accent);
+  font-size: 1.25rem;
+}
+
+.heroStats span {
+  color: var(--mecs-soft);
+  font-size: 0.88rem;
 }
 
 @media screen and (max-width: 996px) {
   .heroBanner {
-    padding: 2rem;
+    padding: 3rem 1rem 2rem;
+  }
+
+  .heroTitle {
+    font-size: 2.65rem;
+  }
+
+  .heroBannerSearching .heroTitle {
+    font-size: 2.35rem;
+  }
+
+  .resultItem em {
+    position: static;
+    display: inline-block;
+    margin-top: 0.75rem;
+  }
+
+  .heroStats {
+    grid-template-columns: 1fr;
   }
 }
 
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+@keyframes resultFadeIn {
+  from {
+    opacity: 0.72;
+    transform: translateY(3px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
