@@ -18,10 +18,10 @@ export const quickPages: WikiPage[] = [
   },
   {
     path: '/docs/projetos/dashboard-financeiro',
-    title: 'Dashboard Financeiro',
+    title: 'Controle Financeiro',
     area: 'Projetos desenvolvidos',
     description: 'Controle financeiro com contas, cartoes, orcamentos, alertas e calendario.',
-    keywords: ['financas', 'dashboard', 'orcamento', 'contas', 'cartoes'],
+    keywords: ['financas', 'controle', 'dashboard', 'orcamento', 'contas', 'cartoes', 'desafio'],
   },
   {
     path: '/docs/projetos/blazerate',

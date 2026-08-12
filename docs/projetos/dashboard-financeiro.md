@@ -1,16 +1,74 @@
 ---
 sidebar_position: 2
-title: Dashboard Financeiro
+title: Controle Financeiro
 description: Projeto web para acompanhamento de financas pessoais com dashboard, API e Supabase.
 ---
 
-# Dashboard Financeiro
+import ProjectGallery from '@site/src/components/ProjectGallery';
+
+# Controle Financeiro
 
 ## Visão geral
 
-O **Dashboard Financeiro** é um projeto web criado para centralizar o acompanhamento de finanças pessoais em uma interface clara, visual e orientada à tomada de decisão. A proposta não era apenas registrar entradas e saídas, mas transformar dados financeiros em leitura rápida: saldo, cartões, orçamentos, alertas, categorias e planejamento no tempo.
+O **Controle Financeiro** é um projeto web criado para centralizar o acompanhamento de finanças pessoais em uma interface clara, visual e orientada à tomada de decisão. A proposta não era apenas registrar entradas e saídas, mas transformar dados financeiros em leitura rápida: saldo, cartões, orçamentos, alertas, categorias e planejamento no tempo.
 
 O projeto foi desenvolvido como um estudo de produto full-cycle, passando por estruturação de experiência, arquitetura de interface, integração com API e organização dos dados financeiros. A ideia principal foi construir uma solução que parecesse simples para o usuário final, mesmo lidando com vários contextos ao mesmo tempo.
+
+## Tecnologias do projeto
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=5fa04e)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178c6)
+![API](https://img.shields.io/badge/API-0f172a?style=for-the-badge&logo=openapiinitiative&logoColor=6ba539)
+![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=for-the-badge&logo=supabase&logoColor=3ecf8e)
+
+## Galeria do projeto
+
+<ProjectGallery
+  items={[
+    {
+      src: '/img/projetos/controle-financeiro/cover.webp',
+      alt: 'Tela de login do Controle Financeiro com formulario centralizado e identidade visual do projeto',
+      caption: 'Tela de login',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/logo.png',
+      alt: 'Logo do projeto Desafio Controle Financeiro',
+      caption: 'Identidade visual do projeto',
+      variant: 'logo',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-01.png',
+      alt: 'Landing page do Controle Financeiro com chamada principal e previa do dashboard',
+      caption: 'Landing page e previa do dashboard',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-02.png',
+      alt: 'Dashboard principal do Controle Financeiro com saldo, alertas, cartoes e saude financeira',
+      caption: 'Dashboard principal',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-03.png',
+      alt: 'Tela de contas e cartoes do Controle Financeiro',
+      caption: 'Contas e cartoes',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-04.png',
+      alt: 'Tela de orcamentos do Controle Financeiro com progresso por categoria',
+      caption: 'Orcamentos por categoria',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-05.png',
+      alt: 'Calendario financeiro do Controle Financeiro com eventos e saldos do mes',
+      caption: 'Calendario financeiro',
+    },
+    {
+      src: '/img/projetos/controle-financeiro/screenshot-06.png',
+      alt: 'Central de notificacoes do Controle Financeiro com alertas financeiros',
+      caption: 'Central de notificacoes',
+    },
+  ]}
+/>
 
 ## Objetivo do projeto
 
@@ -120,7 +178,7 @@ Este projeto demonstra domínio em diferentes camadas de desenvolvimento:
 - uso de feedback visual para melhorar tomada de decisão;
 - preparação da arquitetura para evolução futura.
 
-Mais do que uma tela bonita, o Dashboard Financeiro mostra a capacidade de transformar um problema cotidiano em uma solução estruturada, navegável e tecnicamente coerente.
+Mais do que uma tela bonita, o Controle Financeiro mostra a capacidade de transformar um problema cotidiano em uma solução estruturada, navegável e tecnicamente coerente.
 
 ## Possíveis evoluções
 
@@ -139,6 +197,6 @@ Essas evoluções seguiriam a mesma lógica do projeto original: não apenas adi
 
 ## Resumo para portfólio
 
-O **Dashboard Financeiro** é um sistema web de controle financeiro desenvolvido com **TypeScript, Node.js, Tailwind CSS, API própria e Supabase**. O projeto organiza contas, cartões, orçamentos, alertas e calendário financeiro em uma experiência voltada para clareza, redução de atrito e melhor tomada de decisão.
+O **Controle Financeiro** é um sistema web desenvolvido com **TypeScript, Node.js, Tailwind CSS, API própria e Supabase**. O projeto organiza contas, cartões, orçamentos, alertas e calendário financeiro em uma experiência voltada para clareza, redução de atrito e melhor tomada de decisão.
 
 O principal valor do projeto está na combinação entre engenharia, produto e UX: uma solução que não se limita a exibir dados, mas estrutura informações financeiras para que o usuário entenda sua situação e tome decisões com mais segurança.

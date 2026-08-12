@@ -107,8 +107,35 @@ html[data-theme='dark'] body {
 }
 
 .navbar__link {
+  position: relative;
   border-radius: 8px;
   font-weight: 720;
+  transition:
+    color 160ms ease,
+    background 160ms ease;
+}
+
+.navbar__link::after {
+  position: absolute;
+  right: 0.7rem;
+  bottom: 0.32rem;
+  left: 0.7rem;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  content: "";
+  opacity: 0;
+  transform: scaleX(0.4);
+  transform-origin: center;
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.navbar__link:hover::after,
+.navbar__link--active::after {
+  opacity: 0.78;
+  transform: scaleX(1);
 }
 
 .navbar__link--active {
@@ -382,6 +409,18 @@ html[data-theme='dark'] body {
   }
 }
 
+@keyframes docsReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 [data-theme='dark'] .theme-doc-sidebar-container,
 [data-theme='dark'] .table-of-contents {
   border-color: rgb(167 139 250 / 16%);
@@ -416,6 +455,59 @@ html[data-theme='dark'] body {
 [data-theme='dark'] code {
   border-color: rgb(167 139 250 / 18%);
   background: #1d162c;
+}
+
+.theme-doc-markdown {
+  animation: docsReveal 420ms ease both;
+}
+
+.theme-doc-markdown img[src*="img.shields.io"] {
+  margin: 0 0.3rem 0.45rem 0;
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgb(15 23 42 / 10%);
+  transition:
+    box-shadow 160ms ease,
+    filter 160ms ease,
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.theme-doc-markdown img[src*="img.shields.io"]:hover {
+  filter: saturate(1.08);
+  opacity: 0.96;
+  box-shadow: 0 12px 28px rgb(15 23 42 / 18%);
+  transform: translateY(-2px);
+}
+
+[data-theme='dark'] .theme-doc-markdown img[src*="img.shields.io"] {
+  box-shadow: 0 10px 24px rgb(0 0 0 / 26%);
+}
+
+.theme-doc-markdown > p > img[src*="/img/projetos/"] {
+  display: block;
+  width: 100%;
+  margin: 1rem 0 1.35rem;
+  border: 1px solid rgb(139 92 246 / 18%);
+  border-radius: 8px;
+  box-shadow: 0 16px 42px rgb(15 23 42 / 14%);
+}
+
+[data-theme='dark'] .theme-doc-markdown > p > img[src*="/img/projetos/"] {
+  border-color: rgb(167 139 250 / 20%);
+  box-shadow: 0 18px 48px rgb(0 0 0 / 34%);
+}
+
+.theme-doc-markdown > p > img[src="/img/projetos/controle-financeiro/logo.png"] {
+  max-width: 680px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 1.5rem;
+  background: #070707;
+  object-fit: contain;
+}
+
+body.project-gallery-open {
+  overflow: hidden;
 }
 
 .footer {
@@ -456,6 +548,8 @@ html[data-theme='dark'] body {
 }
 
 .footer__link-item {
+  position: relative;
+  display: inline-block;
   color: #625772;
   font-weight: 650;
   transition:
@@ -463,9 +557,31 @@ html[data-theme='dark'] body {
     opacity 160ms ease;
 }
 
+.footer__link-item::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.14rem;
+  left: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  content: "";
+  opacity: 0;
+  transform: scaleX(0.35);
+  transform-origin: left;
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
 .footer__link-item:hover {
   color: #7c3aed;
   text-decoration: none;
+}
+
+.footer__link-item:hover::after {
+  opacity: 0.72;
+  transform: scaleX(1);
 }
 
 [data-theme='dark'] .footer__link-item {
@@ -501,5 +617,22 @@ html[data-theme='dark'] body {
 
   .navbarSearch:not(.navbarSearch--mobile) {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar__link,
+  .navbar__link::after,
+  .navbarSearch__input,
+  .navbarSearch__clear,
+  .navbarSearch__results,
+  .navbarSearch__result,
+  .navbarSearch__seeAll,
+  .theme-doc-markdown,
+  .theme-doc-markdown img[src*="img.shields.io"],
+  .footer__link-item,
+  .footer__link-item::after {
+    animation: none;
+    transition: none;
   }
 }

@@ -12,6 +12,13 @@ O **BlazeRate** e uma aplicacao web para explorar, pesquisar, favoritar, marcar 
 
 O projeto foi pensado como uma vitrine tecnica: ele mostra dominio de frontend moderno, integracao com servicos externos, organizacao de componentes reutilizaveis, roteamento SPA, controle de estado local, autenticacao e modelagem basica de dados com regras de seguranca.
 
+## Tecnologias do projeto
+
+![Vite](https://img.shields.io/badge/Vite-0f172a?style=for-the-badge&logo=vite&logoColor=646cff)
+![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![APIs](https://img.shields.io/badge/APIs-0f172a?style=for-the-badge&logo=openapiinitiative&logoColor=6ba539)
+
 ## Objetivo do projeto
 
 O objetivo principal foi criar uma plataforma de catalogo audiovisual com uma experiencia fluida para o usuario final. Em vez de ser apenas uma tela de busca consumindo uma API, o BlazeRate foi desenvolvido para simular um produto mais completo, com navegacao por categorias, pagina de detalhes rica, interacoes pessoais e recursos sociais.

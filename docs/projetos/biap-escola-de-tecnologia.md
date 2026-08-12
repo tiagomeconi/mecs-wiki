@@ -12,6 +12,12 @@ O projeto **BIAP - Escola de Tecnologia** e uma aplicacao web desenvolvida como 
 
 Mais do que uma pagina estatica, a ideia foi trabalhar o projeto como uma interface completa de apresentacao: com rotas separadas, componentes reutilizaveis, animacoes, tema claro/escuro e secoes pensadas para conduzir o usuario ate uma acao principal.
 
+## Tecnologias do projeto
+
+![Vite](https://img.shields.io/badge/Vite-0f172a?style=for-the-badge&logo=vite&logoColor=646cff)
+![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+
 ## Objetivo do projeto
 
 O objetivo principal foi simular a presenca digital de uma escola de tecnologia, criando uma pagina que transmitisse inovacao, confianca e praticidade. A interface precisava comunicar rapidamente:

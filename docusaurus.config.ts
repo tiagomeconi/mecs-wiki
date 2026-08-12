@@ -114,6 +114,23 @@ const config: Config = {
             },
           ],
         },
+        {
+          title: 'Contato',
+          items: [
+            {
+              label: 'LinkedIn',
+              href: 'https://www.linkedin.com/in/tiagomeconi/',
+            },
+            {
+              label: 'GitHub',
+              href: 'https://github.com/tiagomeconi',
+            },
+            {
+              label: 'Portfolio',
+              href: 'https://mecs-projects.vercel.app/',
+            },
+          ],
+        },
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Mec's Wiki. Built with Docusaurus.`,
     },

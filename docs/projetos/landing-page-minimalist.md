@@ -14,6 +14,13 @@ A proposta principal do projeto foi construir uma landing page com estetica mini
 
 Mesmo sendo um projeto estatico, ele foi pensado como uma peca de portfolio: a estrutura demonstra dominio sobre HTML semantico, CSS responsivo, organizacao visual, acessibilidade basica, microinteracoes e manipulacao simples de comportamento com JavaScript.
 
+## Tecnologias do projeto
+
+![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=e34f26)
+![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572b6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+
 ## Objetivo do projeto
 
 O objetivo foi desenvolver uma pagina institucional com cara profissional, usando tecnologias fundamentais da web:

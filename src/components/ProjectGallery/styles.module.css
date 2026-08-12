@@ -1,0 +1,356 @@
+.galleryShell {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-auto-columns: minmax(245px, 34%);
+  grid-auto-flow: column;
+  gap: 1rem;
+  min-width: 0;
+  padding: 0.15rem 0.1rem 0.85rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--mecs-accent) transparent;
+}
+
+.scrollButton {
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 2.4rem;
+  border: 0;
+  border-radius: 0;
+  color: var(--mecs-accent);
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1;
+  transition:
+    color 160ms ease,
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.scrollButton:hover {
+  color: var(--mecs-heading);
+  transform: scale(1.1);
+}
+
+.thumbButton {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid rgb(139 92 246 / 18%);
+  border-radius: 8px;
+  color: var(--mecs-text);
+  background: var(--mecs-card-bg);
+  box-shadow: 0 12px 30px rgb(15 23 42 / 12%);
+  cursor: zoom-in;
+  overflow: hidden;
+  scroll-snap-align: start;
+  text-align: left;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.thumbButton:hover {
+  border-color: rgb(139 92 246 / 42%);
+  box-shadow: 0 16px 38px rgb(15 23 42 / 18%);
+  transform: translateY(-2px);
+}
+
+.thumbButton img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+  box-shadow: none;
+}
+
+.logoThumb {
+  background: #070707;
+}
+
+.logoThumb img {
+  padding: 1.25rem;
+  object-fit: contain;
+}
+
+.thumbButton span {
+  display: block;
+  min-height: 3.35rem;
+  padding: 0.8rem 0.9rem;
+  color: var(--mecs-muted);
+  background: var(--mecs-panel-bg);
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.modal:focus {
+  outline: none;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border: 0;
+  background: rgb(6 4 10 / 82%);
+  cursor: zoom-out;
+}
+
+.viewer {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(1180px, 96vw);
+  height: min(760px, 92vh);
+  border: 1px solid rgb(167 139 250 / 28%);
+  border-radius: 8px;
+  background: #0c0913;
+  box-shadow: 0 28px 80px rgb(0 0 0 / 46%);
+  overflow: hidden;
+}
+
+.modalSideButton {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 0;
+  border-radius: 999px;
+  color: rgb(248 245 255 / 84%);
+  background: transparent;
+  cursor: pointer;
+  font-size: 2.05rem;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateY(-50%);
+  transition:
+    color 160ms ease,
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.modalSideButton:hover {
+  color: #ffffff;
+  opacity: 1;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.modalPrevious {
+  left: max(1.2rem, calc((100vw - min(1180px, 96vw)) / 2 - 3.4rem));
+}
+
+.modalNext {
+  right: max(1.2rem, calc((100vw - min(1180px, 96vw)) / 2 - 3.4rem));
+}
+
+.toolbar,
+.navActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 1rem;
+  color: #f8f5ff;
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 4%), transparent),
+    rgb(21 17 31 / 96%);
+}
+
+.toolbar {
+  border-bottom: 1px solid rgb(167 139 250 / 16%);
+}
+
+.navActions {
+  border-top: 1px solid rgb(167 139 250 / 16%);
+}
+
+.toolbar span,
+.navActions span {
+  min-width: 0;
+  color: #d8ccff;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.toolbar > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions,
+.navActions {
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.actions button,
+.navActions button {
+  min-width: auto;
+  min-height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: rgb(248 245 255 / 78%);
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  transition:
+    color 160ms ease,
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.actions button:hover,
+.navActions button:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.actions button:nth-child(2) {
+  color: #f5f0ff;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  margin-left: 0.1rem;
+  color: rgb(248 245 255 / 86%);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.actions button:last-child:hover {
+  color: #ffffff;
+}
+
+.imageScroller {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 1.25rem;
+  overflow: auto;
+}
+
+.modalImage {
+  display: block;
+  border: 1px solid rgb(167 139 250 / 18%);
+  border-radius: 8px;
+  object-fit: contain;
+  transition: width 160ms ease;
+}
+
+.logoImage {
+  padding: 2rem;
+  background: #070707;
+}
+
+.navActions {
+  justify-content: center;
+}
+
+.navActions button {
+  color: rgb(248 245 255 / 78%);
+}
+
+.navActions span {
+  min-width: 3rem;
+  text-align: center;
+}
+
+@media screen and (max-width: 720px) {
+  .galleryShell {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-auto-columns: minmax(230px, 82%);
+  }
+
+  .scrollButton {
+    display: none;
+  }
+
+  .modal {
+    padding: 0.75rem;
+  }
+
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+
+  .toolbar > span {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .viewer {
+    height: 90vh;
+  }
+
+  .modalSideButton {
+    top: auto;
+    bottom: 4.6rem;
+    transform: none;
+  }
+
+  .modalPrevious {
+    left: 1.1rem;
+  }
+
+  .modalNext {
+    right: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thumbButton,
+  .scrollButton,
+  .modalSideButton,
+  .actions button,
+  .navActions button,
+  .modalImage {
+    transition: none;
+  }
+}

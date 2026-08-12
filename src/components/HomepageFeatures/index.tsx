@@ -67,18 +67,34 @@ function Feature({title, href, description}: FeatureItem) {
 
 export default function HomepageFeatures(): ReactNode {
   return (
-    <section className={styles.features}>
-      <div className="container">
-        <div className={styles.sectionHeader}>
-          <span>Navegar por area</span>
-          <p>Entradas organizadas por assunto para consulta rapida.</p>
+    <>
+      <section className={styles.features}>
+        <div className="container">
+          <div className={styles.sectionHeader}>
+            <span>Navegar por area</span>
+            <p>Entradas organizadas por assunto para consulta rapida.</p>
+          </div>
+          <div className="row">
+            {FeatureList.map((props, idx) => (
+              <Feature key={idx} {...props} />
+            ))}
+          </div>
         </div>
-        <div className="row">
-          {FeatureList.map((props, idx) => (
-            <Feature key={idx} {...props} />
-          ))}
+      </section>
+      <section className={styles.portfolioSection}>
+        <div className="container">
+          <Link
+            className={styles.portfolioCallout}
+            to="https://mecs-projects.vercel.app/">
+            <span className={styles.featureKicker}>Portfolio</span>
+            <Heading as="h2">Projetos publicados e experimentos em producao</Heading>
+            <p>
+              Acesse uma vitrine com projetos, interfaces e solucoes
+              desenvolvidas fora da documentacao da wiki.
+            </p>
+          </Link>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

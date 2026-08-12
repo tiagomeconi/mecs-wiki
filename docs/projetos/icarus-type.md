@@ -4,6 +4,8 @@ title: Icarus Type
 description: Aplicacao gamificada para praticar digitacao e ingles usando letras de musica.
 ---
 
+import ProjectGallery from '@site/src/components/ProjectGallery';
+
 # Icarus Type
 
 ## Visao geral
@@ -13,6 +15,37 @@ O **Icarus Type** e um projeto web criado para transformar pratica de digitacao 
 Apesar de parecer apenas um jogo de typing, o projeto foi pensado como uma plataforma completa de treino. Ele combina busca de musicas, letras, traducao, modos de pratica, autenticacao, perfis, favoritos, progresso por XP, desafios diarios, ranking, compartilhamento de resultados e duelos entre jogadores.
 
 O objetivo nao foi criar somente uma tela bonita, mas um produto com fluxo real de uso: entrar, escolher uma musica, praticar, medir resultado, salvar historico, comparar evolucao e voltar depois para continuar melhorando.
+
+## Tecnologias do projeto
+
+![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=e34f26)
+![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572b6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=for-the-badge&logo=supabase&logoColor=3ecf8e)
+![APIs](https://img.shields.io/badge/APIs-0f172a?style=for-the-badge&logo=openapiinitiative&logoColor=6ba539)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+
+## Galeria do projeto
+
+<ProjectGallery
+  items={[
+    {
+      src: '/img/projetos/icarus-type/screenshot-1.webp',
+      alt: 'Tela inicial do Icarus Type com busca, artistas recentes e atalhos de modo',
+      caption: 'Tela inicial com busca e artistas recentes',
+    },
+    {
+      src: '/img/projetos/icarus-type/screenshot-2.webp',
+      alt: 'Tela de spotlight de artista do Icarus Type com lista de musicas e status de sincronizacao',
+      caption: 'Spotlight de artista e lista de musicas',
+    },
+    {
+      src: '/img/projetos/icarus-type/screenshot-3.webp',
+      alt: 'Tela de pratica do Icarus Type com letra, metricas de digitacao, teclado virtual e player Spotify',
+      caption: 'Modo de pratica com letra, metricas e player',
+    },
+  ]}
+/>
 
 ## Proposito do projeto
 
